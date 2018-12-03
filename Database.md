@@ -1,6 +1,6 @@
 # Database predicates
 
-For each of the packet parameters, there are various predicates, for each of the three behaviours - accept, reject and drop. This allows configuration to be done in such a manner that, for each parameter, the behaviour can be defined.
+For each of the packet parameters, there are various predicates, for each of the three behaviours: accept, reject and drop. This allows configuration to be done in such a manner that, for each parameter, the behaviour can be defined.
 
 ## Accept Predicates ##
 
