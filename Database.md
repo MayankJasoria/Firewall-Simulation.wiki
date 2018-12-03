@@ -4,7 +4,7 @@ For each of the packet parameters, there are various predicates, for each of the
 
 ## Accept Predicates ##
 
-####Adapter clauses:####
+#### Adapter clauses ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -12,7 +12,7 @@ For each of the packet parameters, there are various predicates, for each of the
 |`accept_adapter_l/1` | List of Adapter IDs (list of strings) | Stores a list of adapter IDs which are to be specified as accepted values. |
 |`accept_adapter_r/2`| Min Adapter ID (string), Max Adapter ID (string) | Stores a range of adapter IDs (min value, max-value; both inclusive) which are to be specified as accepted values. |
 
-####Ethernet clauses:####
+#### Ethernet clauses ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -25,7 +25,7 @@ For each of the packet parameters, there are various predicates, for each of the
 |`accept_ether_vid_r_proto/3`| Min VLAN ID (number), Max VLAN ID (number), Protocol ID (alias) (atom)| Stores a range of VLAN IDs associated with a single protocol ID (alias) which together are to be specified as accepted combination of ethernet VLAN IDs and protocol. |
 |`accept_ether_vid_r_proto_l/3`| Min VLAN ID (number), Max VLAN ID (number), List of Protocol IDs (aliases) (list of atoms)| Stores a range of VLAN IDs and a list of associated Protocol IDS (aliases) which together are to be specified as accepted combination of ethernet VLAN IDs and protocols. |
 
-####IPv4 Predicates####
+#### IPv4 Predicates ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -41,7 +41,7 @@ For each of the packet parameters, there are various predicates, for each of the
 |`accept_ip_src_dst_addr_r/4`| Min Source IPv4 address (string), Max source IPv4 address (string), Min destination IPv4 address (string), Max destination IPv4 address (string)| Stores a range of source IPv4 addresses and a range of destination IPv4 addresses which together are to be specified as accepted source and destination IPv4 addresses. |
 |`accept_ip_src_dst_addr_r/5`| Min Source IPv4 address (string), Max source IPv4 address (string), Min destination IPv4 address (string), Max destination IPv4 address (string), IPv4 Protocol ID (number)| Stores a range of source IPv4 addresses, a range of destination IPv4 addresses and an IPv4 protocol ID, which together are to be specified as accepted source and destination IPv4 addresses for a specific IPv4 Protocol ID. |
 
-####TCP/UDP Predicates####
+#### TCP/UDP Predicates ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -52,7 +52,7 @@ For each of the packet parameters, there are various predicates, for each of the
 |`accept_udp_dst_port/1`| Destination UDP Port number (number)| Stores a destination UDP Port number which is to be specified as an accepted destination UDP Port number. |
 |`accept_srp_src_dst_port/2`| Source UDP Port number (number), Destination UDP Port number (number)| Stores a source UDP Port number and a destination UDP Port number which together are to be specified as accepted source UDP Port number and destination UDP Port number. |
 
-####ICMP Predicates####
+#### ICMP Predicates ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -62,7 +62,7 @@ For each of the packet parameters, there are various predicates, for each of the
 
 ## Reject Predicates ##
 
-####Adapter clauses:####
+#### Adapter clauses ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -70,7 +70,7 @@ For each of the packet parameters, there are various predicates, for each of the
 |`reject_adapter_l/1` | List of Adapter IDs (list of strings) | Stores a list of adapter IDs which are to be specified as rejected values. |
 |`reject_adapter_r/2`| Min Adapter ID (string), Max Adapter ID (string) | Stores a range of adapter IDs (min value, max-value; both inclusive) which are to be specified as rejected values. |
 
-####Ethernet clauses:####
+#### Ethernet clauses ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -83,7 +83,7 @@ For each of the packet parameters, there are various predicates, for each of the
 |`reject_ether_vid_r_proto/3`| Min VLAN ID (number), Max VLAN ID (number), Protocol ID (alias) (atom)| Stores a range of VLAN IDs associated with a single protocol ID (alias) which together are to be specified as rejected combination of ethernet VLAN IDs and protocol. |
 |`reject_ether_vid_r_proto_l/3`| Min VLAN ID (number), Max VLAN ID (number), List of Protocol IDs (aliases) (list of atoms)| Stores a range of VLAN IDs and a list of associated Protocol IDS (aliases) which together are to be specified as rejected combination of ethernet VLAN IDs and protocols. |
 
-####IPv4 Predicates####
+#### IPv4 Predicates ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -99,7 +99,7 @@ For each of the packet parameters, there are various predicates, for each of the
 |`reject_ip_src_dst_addr_r/4`| Min Source IPv4 address (string), Max source IPv4 address (string), Min destination IPv4 address (string), Max destination IPv4 address (string)| Stores a range of source IPv4 addresses and a range of destination IPv4 addresses which together are to be specified as rejected source and destination IPv4 addresses. |
 |`reject_ip_src_dst_addr_r/5`| Min Source IPv4 address (string), Max source IPv4 address (string), Min destination IPv4 address (string), Max destination IPv4 address (string), IPv4 Protocol ID (number)| Stores a range of source IPv4 addresses, a range of destination IPv4 addresses and an IPv4 protocol ID, which together are to be specified as rejected source and destination IPv4 addresses for a specific IPv4 Protocol ID. |
 
-####TCP/UDP Predicates####
+#### TCP/UDP Predicates ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -110,7 +110,7 @@ For each of the packet parameters, there are various predicates, for each of the
 |`reject_udp_dst_port/1`| Destination UDP Port number (number)| Stores a destination UDP Port number which is to be specified as an rejected destination UDP Port number. |
 |`reject_srp_src_dst_port/2`| Source UDP Port number (number), Destination UDP Port number (number)| Stores a source UDP Port number and a destination UDP Port number which together are to be specified as rejected source UDP Port number and destination UDP Port number. |
 
-####ICMP Predicates####
+#### ICMP Predicates ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -120,7 +120,7 @@ For each of the packet parameters, there are various predicates, for each of the
 
 ## Drop Predicates ##
 
-**Adapter clauses:**
+#### Adapter clauses ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -128,7 +128,7 @@ For each of the packet parameters, there are various predicates, for each of the
 |`drop_adapter_l/1` | List of Adapter IDs (list of strings) | Stores a list of adapter IDs which are to be specified as adapter IDs to be dropped. |
 |`drop_adapter_r/2`| Min Adapter ID (string), Max Adapter ID (string)| Stores a range of adapter IDs (min value, max-value; both inclusive) which are to be specified as adapter IDs to be dropped. |
 
-**Ethernet clauses:**
+#### Ethernet clauses ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -141,7 +141,7 @@ For each of the packet parameters, there are various predicates, for each of the
 |`drop_ether_vid_r_proto/3`| Min VLAN ID (number), Max VLAN ID (number), Protocol ID (alias) (atom)| Stores a range of VLAN IDs associated with a single protocol ID (alias) which together are to be specified as a combination of ethernet VLAN IDs and protocol to be dropped. |
 |`drop_ether_vid_r_proto_l/3`| Min VLAN ID (number), Max VLAN ID (number), List of Protocol IDs (aliases) (list of atoms)| Stores a range of VLAN IDs and a list of associated Protocol IDS (aliases) which together are to be specified as combination of ethernet VLAN IDs and protocols to be dropped. |
 
-**IPv4 Predicates**
+#### IPv4 Predicates ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -157,7 +157,7 @@ For each of the packet parameters, there are various predicates, for each of the
 |`drop_ip_src_dst_addr_r/4`| Min Source IPv4 address (string), Max source IPv4 address (string), Min destination IPv4 address (string), Max destination IPv4 address (string)| Stores a range of source IPv4 addresses and a range of destination IPv4 addresses which together are to be specified as source and destination IPv4 addresses to be dropped. |
 |`drop_ip_src_dst_addr_r/5`| Min Source IPv4 address (string), Max source IPv4 address (string), Min destination IPv4 address (string), Max destination IPv4 address (string), IPv4 Protocol number (number)| Stores a range of source IPv4 addresses, a range of destination IPv4 addresses and an IPv4 protocol ID, which together are to be specified as source and destination IPv4 addresses for a specific IPv4 Protocol ID to be dropped. |
 
-**TCP/UDP Predicates**
+#### TCP/UDP Predicates ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
@@ -168,7 +168,7 @@ For each of the packet parameters, there are various predicates, for each of the
 |`drop_udp_dst_port/1`| Destination UDP Port number (number)| Stores a destination UDP Port number which is to be specified as a destination UDP Port number to be dropped. |
 |`drop_srp_src_dst_port/2`| Source UDP Port number (number), Destination UDP Port number (number)| Stores a source UDP Port number and a destination UDP Port number which together are to be specified as source UDP Port number and destination UDP Port number to be dropped. |
 
-**ICMP Predicates**
+#### ICMP Predicates ####
 
 | Predicate | Parameter(s) | Description |
 | :---: | :---: | :--- |
