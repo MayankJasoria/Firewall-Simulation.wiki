@@ -1,6 +1,6 @@
 # Database predicates
 
-For each of the packet parameters, there are various predicates, for each of the three behaviours: accept, reject and drop. This allows configuration to be done in such a manner that, for each parameter, the behaviour can be defined.
+For each of the packet parameters, there are various predicates, for each of the three behaviours: accept, reject and drop. This allows configuration to be done in such a manner that, for each parameter, the behaviour can be defined. This file is supposed to simulate the behaviour of a config.ini file for a firewall setup, based on the [Firewall rule language](https://www.ibm.com/support/knowledgecenter/en/SSB2MG_4.6.2/com.ibm.ips.doc/concepts/firewall_rules_language.htm) and [Firewall rule syntax](https://www.ibm.com/support/knowledgecenter/en/SSB2MG_4.6.2/com.ibm.ips.doc/references/firewall_rule_syntax.htm).
 
 ## Accept Predicates ##
 
